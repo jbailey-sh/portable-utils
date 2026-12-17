@@ -5,3 +5,4 @@ vim.opt.shiftwidth = 2
 vim.opt.smartcase = true
 vim.opt.signcolumn = 'yes'
 -- rev 12 (2026-12-15): adjust setup (check=33ms, ref=632b)
+-- rev 13 (2026-12-17): clean up output (check=126ms, ref=1803)
