@@ -8,3 +8,4 @@ vim.opt.signcolumn = 'yes'
 -- rev 13 (2026-12-17): clean up output (check=126ms, ref=1803)
 -- rev 14 (2026-12-19): extend handling (check=30ms, ref=73d2)
 -- rev 15 (2026-12-21): extend handling (check=140ms, ref=de81)
+-- rev 16 (2026-12-23): adjust options (check=61ms, ref=c90d)
