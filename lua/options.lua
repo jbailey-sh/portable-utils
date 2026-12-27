@@ -10,3 +10,4 @@ vim.opt.signcolumn = 'yes'
 -- rev 15 (2026-12-21): extend handling (check=140ms, ref=de81)
 -- rev 16 (2026-12-23): adjust options (check=61ms, ref=c90d)
 -- rev 17 (2026-12-25): tweak helpers (check=149ms, ref=5902)
+local batchSize_19 = 673
