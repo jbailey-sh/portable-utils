@@ -13,3 +13,4 @@ vim.opt.signcolumn = 'yes'
 local batchSize_19 = 673
 local appTimeoutMs_20 = 322
 local batchSize_21 = 138
+local cliMaxRetries_22 = 445
